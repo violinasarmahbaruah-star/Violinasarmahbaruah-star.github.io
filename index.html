@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Violina Sarmah Baruah | Academic CV</title>
+  <style>
+    :root {
+      --primary: #1a365d;
+      --accent: #2b6cb0;
+      --text: #2d3748;
+      --muted: #4a5568;
+      --border: #e2e8f0;
+      --bg-light: #f7fafc;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px;
+      background-color: #ffffff;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      border-bottom: 3px solid var(--primary);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+
+    .header-info h1 {
+      margin: 0 0 8px 0;
+      font-size: 2rem;
+      color: var(--primary);
+      letter-spacing: 0.5px;
+    }
+
+    .contact-line {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin: 3px 0;
+    }
+
+    .contact-line a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact-line a:hover {
+      text-decoration: underline;
+    }
+
+    .profile-photo {
+      width: 115px;
+      height: 135px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .btn-print {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .btn-print:hover {
+      background-color: var(--accent);
+    }
+
+    /* Sections */
+    h2 {
+      font-size: 1.2rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 5px;
+      margin-top: 32px;
+      margin-bottom: 14px;
+    }
+
+    h3 {
+      font-size: 1.02rem;
+      color: var(--accent);
+      margin: 18px 0 8px 0;
+    }
+
+    .summary {
+      background-color: var(--bg-light);
+      padding: 14px 18px;
+      border-left: 4px solid var(--accent);
+      border-radius: 0 4px 4px 0;
+      margin-bottom: 24px;
+    }
+
+    /* Education */
+    .edu-item {
+      margin-bottom: 18px;
+    }
+
+    .edu-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      font-weight: 700;
+      color: #1a202c;
+    }
+
+    .edu-sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .edu-details {
+      font-size: 0.94rem;
+      margin: 4px 0 0 0;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 0.93rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--bg-light);
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    /* Lists */
+    ul, ol {
+      margin: 6px 0 12px 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+      }
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      th { display: none; }
+      td { border-top: none; }
+      tr { margin-bottom: 12px; border: 1px solid var(--border); }
+    }
+
+    /* Print Styling */
+    @media print {
+      body { padding: 0; max-width: 100%; }
+      .btn-print { display: none; }
+      a { color: #000; text-decoration: none; }
+      h2 { page-break-after: avoid; }
+      table, .edu-item { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-info">
+      <h1>Violina Sarmah Baruah</h1>
+      <div class="contact-line">Biswanath Chariali, Assam, India – 784176</div>
+      <div class="contact-line">
+        Email: <a href="mailto:violinasarmahbaruah@gmail.com">violinasarmahbaruah@gmail.com</a> |
+        Phone: +91-8011456078
+      </div>
+      <div class="contact-line">
+        GitHub: <a href="https://github.com/Violinasarmahbaruah-star" target="_blank">github.com/Violinasarmahbaruah-star</a>
+      </div>
+      <button class="btn-print" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+    <!-- Upload your photo as profile.jpg in the same GitHub folder, or remove this line -->
+    <img src="profile.jpg" alt="Violina Sarmah Baruah" class="profile-photo" onerror="this.style.display='none'">
+  </header>
+
+  <!-- SUMMARY -->
+  <div class="summary">
+    Dedicated postgraduate researcher with demonstrated expertise in agricultural soil science, soil and water conservation, soil microbiology, forestry, remote sensing and its academic research methodologies, and advanced data analytics. Proficient in data interpretation, technical writing, and innovative laboratory techniques.
+  </div>
+
+  <!-- EDUCATION -->
+  <h2>Education</h2>
+
+  <div class="edu-item">
+    <div class="edu-header">
+      <span>Master of Science (M.Sc.) in Agriculture — Soil Science &amp; Water Conservation</span>
+      <span>2022–2024</span>
+    </div>
+    <div class="edu-sub">Institute of Agricultural Sciences, Banaras Hindu University (BHU), Varanasi | <strong>CGPA: 8.63/10</strong></div>
+    <p class="edu-details"><strong>Relevant Coursework:</strong> Soil Science, Agricultural Chemistry, Microbiology (rhizosphere &amp; phyllosphere dynamics), Land Degradation and Management, Problematic Soils, Soil Salinity and Alkalinity, Medicinal Crops, Forestry, GIS.</p>
+  </div>
+
+  <div class="edu-item">
+    <div class="edu-header">
+      <span>Bachelor of Science (B.Sc. Hons.) in Agriculture</span>
+      <span>2018–2022</span>
+    </div>
+    <div class="edu-sub">Assam Agricultural University (AAU), Jorhat | <strong>CGPA: 8.47/10</strong></div>
+    <p class="edu-details"><strong>Relevant Coursework:</strong> Agronomy, Soil Science, Plant Science, Agricultural Meteorology, Horticulture, Agricultural Engineering, Entomology, Nematology, Pathology, Extension, Statistics.</p>
+  </div>
+
+  <!-- RESEARCH EXPERIENCE -->
+  <h2>Research Experience</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 14%;">Period</th>
+        <th style="width: 24%;">Institution</th>
+        <th style="width: 20%;">Position / Role</th>
+        <th style="width: 42%;">Research Topic / Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>2024–2025</td>
+        <td>Laboratory of Chemistry, BHU</td>
+        <td>Research Student</td>
+        <td>Nanomaterial synthesis, SEM, TEM applications</td>
+      </tr>
+      <tr>
+        <td>2022–2024</td>
+        <td>Soil Science Laboratory, BHU</td>
+        <td>Research Student</td>
+        <td>Lab experiments, thesis work, soil analysis (pH, EC, BD, PD, Carbon, N, P, K, S, Ca, Zn, Cd), soil enzymes, microbial activity</td>
+      </tr>
+      <tr>
+        <td>2022</td>
+        <td>Krishi Vigyan Kendra, Dhemaji</td>
+        <td>Student Extension Worker</td>
+        <td>Rural Agricultural Work Experience Programme (RAWEP)</td>
+      </tr>
+      <tr>
+        <td>2021–2022</td>
+        <td>Assam Agricultural University</td>
+        <td>Lab Intern</td>
+        <td>Experiential Learning Programme (ELP)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- PUBLICATIONS -->
+  <h2>Publications &amp; Books</h2>
+
+  <h3>Review Articles</h3>
+  <ol>
+    <li>Bharadwaj, R. K., &amp; Baruah, V. (2024). A Critical Review on the Tree Diversity and their Services in Indigenous Agroforestry Systems of Indian East Himalayan Region. <em>International Journal of Agriculture, Environment and Biotechnology (IJAEB)</em>, 17 (Special Issue): 497–508, August 2024. DOI: <a href="https://doi.org/10.30954/0974-1712.03.2024.41" target="_blank">10.30954/0974-1712.03.2024.41</a></li>
+    <li>Parganiha, S., Sharma, R., Baruah, V., &amp; Meena, R. (2025). Nanobiochar as a Climate-Smart Tool: Carbon Sequestration and GHG Mitigation Potential. <em>Innovative Agriculture</em>, 3048-989X.</li>
+    <li>Hussain, A., Chandravanshi, R., Baruah, V., Saini, A. K., &amp; Mani, A. (2025). Impact of Ground Water Depletion on Agricultural Sustainability. <em>Agriculture &amp; Food: E-Newsletter</em>, E-ISSN 2581-8317.</li>
+  </ol>
+
+  <h3>Books</h3>
+  <ul>
+    <li><strong><em>Emerging Concepts and Technologies in Soil Science</em></strong> (First Edition, 2026). Authors: Dr. Lalit Krishna Yadav, Dr. Sarvendra Kumar, Mr. Soumyajeet Pradhan, Mr. Gourav Sundan, Ms. Violina Sarmah Baruah. Publisher: RL International Publications. Pages: 300. ISBN: 978-81-69306-85-0. DOI: <a href="https://doi.org/10.5281/zenodo.20149189" target="_blank">10.5281/zenodo.20149189</a></li>
+  </ul>
+
+  <!-- PROJECTS, SEMINARS & TRAINING -->
+  <h2>Projects, Seminars &amp; Training</h2>
+
+  <h3>Projects</h3>
+  <ol>
+    <li><em>Metal-, Metal Oxide- and Carbon Nanomaterials based Smart Agrochemicals and their Applications in Sustainable Agriculture.</em></li>
+    <li>National Agriculture Higher Education Project (NAHEP) internship programme on <em>Production Practices, Value Addition and Export Potential</em> by Daffodil Nursery under the Department of Agriculture and Cooperation, Ministry of Agriculture, Govt. of India.</li>
+  </ol>
+
+  <h3>National Seminars</h3>
+  <ul>
+    <li>"Use of DSSAT Models for Precision Agriculture – DSSAT-CSM for simulating yield and Organic C and N" at the National Seminar on <em>Future Strategies for Sustainability in Indian Agriculture and Food Security</em> (Feb. 05–06, 2023), organized by KVK, Institute of Agricultural Sciences, Banaras Hindu University.</li>
+  </ul>
+
+  <h3>Workshops &amp; Winter School</h3>
+  <ul>
+    <li><strong>Winter School:</strong> 30-day International Winter School on <em>"Navigating Agricultural Transformations for Upliftment of Rural Excellence"</em> (Nature: 2024), organized by AgriMeet, ICAR, NDRI, and SFU (Russia).</li>
+    <li><strong>Workshop:</strong> Faculty Development Programme on <em>"Next Generation AI for Remote Sensing Data Analytics and Multi-Domain Applications"</em> from IIT Roorkee, NIT Patna, IIT Guwahati, and IIITDM Jabalpur.</li>
+  </ul>
+
+  <h3>Webinars (NAHEP)</h3>
+  <ol>
+    <li>International webinar on <em>"Climate Smart Agriculture"</em> under National Agriculture Higher Education Project (NAHEP).</li>
+    <li>National webinar on <em>"Present status of Protection of Plant Varieties and Farmers' Rights Act 2001 and Commercialization of Varieties Registered under PPVRA 2001"</em> under NAHEP.</li>
+    <li>Lecture on <em>"Climate Change Adaptation in Dry Land Agriculture and a Brief about University of Western Australia"</em> under NAHEP.</li>
+  </ol>
+
+  <!-- TOOLS & TECHNIQUES -->
+  <h2>Tools &amp; Techniques</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 30%;">Field</th>
+        <th style="width: 70%;">Tools / Techniques</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Soil Analysis</strong></td>
+        <td>pH, EC, Physical Properties, Chemical Properties (Available OC, N, P, K, S, Ca, Zn, Cd), Biological Properties (Basal soil respiration, soil microbes, and enzymes: dehydrogenase, phosphatase, urease)</td>
+      </tr>
+      <tr>
+        <td><strong>Analytical Chemistry</strong></td>
+        <td>AAS, Flame Photometer, pH Meter, EC Meter, Spectrophotometer, Elemental Analyser, SEM, TEM</td>
+      </tr>
+      <tr>
+        <td><strong>Advanced Agricultural Applications</strong></td>
+        <td>DSSAT 4.0 crop modelling, Google Earth Engine, GIS exploratory data analysis</td>
+      </tr>
+      <tr>
+        <td><strong>Statistical Analysis &amp; Computing</strong></td>
+        <td>SPSS, ANOVA, DMRT, MS Office, WPS Office, R (data cleaning with <code>dplyr</code>, data visualisation with <code>ggplot2</code>, descriptive &amp; inferential statistics, regression modelling, reproducible reports with R Markdown)</td>
+      </tr>
+      <tr>
+        <td><strong>Practical Fieldwork</strong></td>
+        <td>Field trials (CRD, RBD, LSD, Strip Plot design, Split Plot design), Pot culture, Greenhouse cultivation</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- LANGUAGE PROFICIENCY -->
+  <h2>Language Proficiency</h2>
+  <ul>
+    <li><strong>English:</strong> TOEFL Score: 5.0 of 6 (CEFR C1), Year: 2026</li>
+  </ul>
+
+</body>
+</html>
